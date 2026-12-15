@@ -20,3 +20,19 @@ End-to-end **Data Analytics, Business Intelligence, and Machine Learning** proje
 ## 💡 Strategic Recommendations
 * **Enforce DTI Thresholds:** Cap automatic approvals at **45% DTI** and require additional guarantees for *Debt Consolidation* applicants.
 * **Risk-Based Early Collections:** Use ML probability tiers (`High Risk >55%`) to trigger proactive SMS/phone follow-ups before accounts escalate to costly legal actions.
+## 📊 Power BI Dashboard & ML Evaluation
+
+### 1. Executive Overview
+![Executive Overview](documentation/dashboard_screenshots/01_executive_overview.png)
+
+### 2. Risk & Customer Analysis
+![Risk & Customer Analysis](documentation/dashboard_screenshots/02_risk_customer_analysis.png)
+
+### 3. Repayment & Collections Monitoring
+![Repayment & Collections Monitoring](documentation/dashboard_screenshots/03_repayment_collections.png)
+
+### 4. ML Risk & Predictions
+![ML Risk & Predictions](documentation/dashboard_screenshots/04_ml_risk_predictions.png)
+
+### 5. ROC Curves Comparison
+![ROC Curves Comparison](machine_learning/evaluation/roc_curves_comparison.png)
