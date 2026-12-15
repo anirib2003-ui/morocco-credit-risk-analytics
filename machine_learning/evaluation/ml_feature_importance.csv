@@ -1,0 +1,16 @@
+feature,importance
+debt_to_income_ratio,0.14310213898085317
+annual_interest_rate,0.08920834097153385
+monthly_income_mad,0.08732714766103447
+employment_years,0.07848798965527491
+credit_history_length_months,0.06752590873213773
+monthly_installment_mad,0.05738678682392615
+existing_debt_mad,0.056001393064031575
+years_at_current_address,0.048620166957217575
+previous_defaults,0.039150005012123956
+employment_status_Fixed-Term Contract,0.03883833186267561
+age,0.03791056179486833
+principal_amount_mad,0.03676067590768017
+employment_status_Civil Servant,0.028253696214269052
+loan_term_months,0.021309619893989957
+household_size,0.016859899480174936
